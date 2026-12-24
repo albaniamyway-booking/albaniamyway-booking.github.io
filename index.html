@@ -13,4 +13,10 @@ const nights=Math.round((new Date(P.get("d"))-new Date(P.get("a")))/864e5);
 document.getElementById("n").textContent=v("name");
 for(const [k,x] of [["Reference",v("ref")],["Passport",v("pp")],["Nationality",v("nat")],["Arrival",day(P.get("a"))],["Departure",day(P.get("d"))],["Nights",nights||"—"],["Hotel",v("h")],["Issued",day(P.get("is"))]]){
 const t=document.createElement("dt"),d=document.createElement("dd");t.textContent=k;d.textContent=x;document.getElementById("dl").append(t,d)}
-</script></body></html>
+</script><p style="font-size:12px;color:#777;text-align:center">Visits to this page are counted.</p>
+<script>
+(function(){var r=new URLSearchParams(location.search).get("ref");if(!r)return;
+var i=new Image();i.referrerPolicy="no-referrer";
+i.src="https://albaniamyway.goatcounter.com/count?p="+encodeURIComponent("/ref/"+r)+"&rnd="+Math.random();})();
+</script>
+</body></html>
